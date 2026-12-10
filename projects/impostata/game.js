@@ -1,4 +1,4 @@
-/* Impostata — browser port of the Android game (github.com/icedpotat/Impostata).
+/* Impostata — browser port of the Android game (github.com/wintercarrot/Impostata).
  * Pass-and-play: everything stays in this browser (localStorage). */
 (() => {
   'use strict';
